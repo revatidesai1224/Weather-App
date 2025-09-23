@@ -1,0 +1,150 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(bg.jpg);
+    background-size: cover;
+    background-position: center;
+
+}
+
+.container {
+    max-height: 400px;
+    width: 350px;
+    background-color: rgba(255, 255, 255, .1);
+    backdrop-filter: blur(20px);
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.container .search-container {
+    height: 50px;
+    width: 100%;
+}
+
+.search-container input {
+    height: 40px;
+    width: 250px;
+    padding-left: 10px;
+    margin-left: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background-color: rgba(240, 255, 255, 0.083);
+    font-weight: 600;
+    font-size: 16px;
+    color: #fff;
+}
+
+.search-container button {
+    background-color: rgba(240, 255, 255, 0.083);
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    color: #fff;
+}
+
+.search-container button .l{
+    font-size: 20px;
+}
+
+.weather-info{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 300px;
+    width: 100%;
+}
+
+.weather-info #Weather-img{
+    height: 100px;
+    width: 100px;
+    font-size: 100px;
+    text-align: center;
+    color: #fff;
+}
+
+.weather-info #Weather-img .img{
+    height: 100px;
+    width: 100px;
+}
+
+.weather-info .temp,.city{
+    padding: 5px;
+    color: #fff;
+}
+
+
+.weather-info .city{
+    width: 100%;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.weather-info .detailes{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 200px;
+    width: 100%;
+}
+
+.weather-info .detailes .column{
+    display: flex;
+    height:80px;
+    width: 150px;
+    width: fit-content;
+    border-radius: 10px;
+    box-shadow: 0 0 20px ;
+    background-color: rgba(240, 255, 255, 0.083);
+    padding: 5px;  
+}
+
+.column span{
+    height: 70px;
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+}
+
+.fa-solid{
+    font-size: 70px;
+}
+
+.w{
+    font-size: 30px;
+    color: #fff;
+}
+
+.h{
+    font-size: 30px;
+    color: #fff;
+}
+
+.column .info{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 70px;
+    width: 100px;
+}
+
+.info p{
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #fff;
+}
